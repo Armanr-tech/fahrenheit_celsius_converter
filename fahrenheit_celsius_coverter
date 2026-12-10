@@ -1,0 +1,14 @@
+#!/usr/bin/env python3
+Fahrenheit = float(input('Fahrenheit temp: '))
+
+def fahrenheit_to_celsius():
+    return (Fahrenheit - 32) * 5/9
+
+print('Celsius:', fahrenheit_to_celsius())
+
+Celsius = float(input('Celsius temp: '))
+
+def celsius_to_fahrenheit():
+    return (Celsius * 1.8) + 32
+
+print('Fahrenheit:', celsius_to_fahrenheit())
